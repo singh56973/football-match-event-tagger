@@ -1,0 +1,181 @@
+match_id,time_stamp,event_type,player_jersey,team,outcome
+M1,82:07,Goal,8,Arsenal,Successful
+M1,18:47,Goal,19,Manchester City,Successful
+M1,05:01,Goal,8,Manchester City,Successful
+M1,72:12,Shot on Target,8,Arsenal,Goal
+M1,76:17,Goal,23,Manchester City,Successful
+M1,44:17,Foul,25,Manchester City,Free Kick
+M1,14:05,Offside,12,Manchester City,Flagged
+M1,78:16,Goal,18,Arsenal,Successful
+M1,49:05,Assist,27,Arsenal,Successful
+M1,74:12,Shot on Target,2,Manchester City,Saved
+M1,38:05,Foul,13,Manchester City,Free Kick
+M1,59:40,Corner,12,Manchester City,Unsuccessful
+M1,27:42,Corner,20,Manchester City,Successful
+M1,69:46,Foul,15,Manchester City,Free Kick
+M1,35:59,Shot on Target,22,Manchester City,Goal
+M1,08:14,Goal,13,Arsenal,Successful
+M1,09:13,Assist,7,Arsenal,Successful
+M1,51:56,Shot on Target,5,Arsenal,Goal
+M1,18:15,Shot on Target,24,Arsenal,Goal
+M1,75:25,Corner,5,Manchester City,Unsuccessful
+M1,12:48,Goal,5,Manchester City,Successful
+M1,88:27,Assist,13,Manchester City,Successful
+M1,77:29,Assist,18,Arsenal,Successful
+M1,88:46,Goal,25,Arsenal,Successful
+M1,15:18,Offside,15,Manchester City,Flagged
+M1,34:32,Foul,28,Manchester City,Free Kick
+M1,82:32,Assist,5,Manchester City,Successful
+M1,21:34,Assist,20,Manchester City,Successful
+M1,63:01,Goal,29,Arsenal,Successful
+M1,31:03,Foul,3,Manchester City,Free Kick
+M1,09:48,Assist,5,Manchester City,Successful
+M1,71:10,Corner,7,Arsenal,Successful
+M1,40:25,Shot on Target,15,Arsenal,Goal
+M1,16:15,Foul,11,Manchester City,Yellow Card
+M1,76:35,Foul,1,Manchester City,Yellow Card
+M1,81:03,Foul,29,Manchester City,Yellow Card
+M1,43:04,Assist,9,Manchester City,Successful
+M1,28:34,Foul,8,Arsenal,Free Kick
+M1,53:12,Goal,22,Manchester City,Successful
+M1,46:27,Offside,28,Arsenal,Flagged
+M1,87:41,Shot on Target,2,Manchester City,Goal
+M1,44:51,Goal,7,Manchester City,Successful
+M1,69:28,Foul,6,Arsenal,Free Kick
+M1,60:15,Goal,26,Arsenal,Successful
+M1,07:41,Assist,3,Manchester City,Successful
+M1,22:26,Offside,7,Arsenal,Flagged
+M1,08:10,Offside,13,Manchester City,Flagged
+M1,59:18,Offside,5,Arsenal,Flagged
+M1,38:13,Goal,24,Manchester City,Successful
+M1,08:03,Assist,17,Arsenal,Successful
+M1,08:32,Goal,3,Manchester City,Successful
+M1,87:55,Foul,4,Arsenal,Yellow Card
+M1,75:38,Goal,14,Manchester City,Successful
+M1,34:13,Shot on Target,8,Arsenal,Goal
+M1,51:08,Shot on Target,15,Arsenal,Goal
+M1,10:00,Offside,3,Manchester City,Flagged
+M1,65:16,Foul,29,Arsenal,Yellow Card
+M1,32:23,Corner,15,Manchester City,Unsuccessful
+M1,79:51,Shot on Target,22,Manchester City,Goal
+M1,85:06,Foul,4,Arsenal,Yellow Card
+M2,71:09,Corner,20,Chelsea,Successful
+M2,44:13,Shot on Target,17,Chelsea,Goal
+M2,33:57,Goal,21,Liverpool,Successful
+M2,36:02,Goal,25,Chelsea,Successful
+M2,82:16,Foul,18,Chelsea,Free Kick
+M2,72:00,Goal,29,Liverpool,Successful
+M2,70:02,Corner,14,Liverpool,Successful
+M2,06:19,Corner,29,Liverpool,Unsuccessful
+M2,27:43,Foul,12,Liverpool,Free Kick
+M2,80:47,Foul,28,Liverpool,Yellow Card
+M2,23:56,Offside,6,Liverpool,Flagged
+M2,53:51,Shot on Target,9,Liverpool,Saved
+M2,90:06,Offside,28,Liverpool,Flagged
+M2,29:12,Offside,10,Chelsea,Flagged
+M2,29:01,Shot on Target,13,Liverpool,Goal
+M2,36:55,Goal,12,Chelsea,Successful
+M2,87:53,Assist,1,Chelsea,Successful
+M2,34:11,Assist,2,Chelsea,Successful
+M2,77:27,Corner,14,Chelsea,Successful
+M2,50:57,Assist,9,Liverpool,Successful
+M2,56:00,Assist,12,Liverpool,Successful
+M2,09:42,Corner,22,Chelsea,Successful
+M2,39:32,Corner,11,Chelsea,Unsuccessful
+M2,90:18,Assist,7,Liverpool,Successful
+M2,86:24,Shot on Target,20,Liverpool,Goal
+M2,52:35,Goal,10,Chelsea,Successful
+M2,56:50,Assist,15,Chelsea,Successful
+M2,57:43,Foul,26,Chelsea,Yellow Card
+M2,85:05,Corner,3,Chelsea,Successful
+M2,87:19,Foul,5,Liverpool,Yellow Card
+M2,06:15,Offside,15,Liverpool,Flagged
+M2,81:36,Foul,16,Chelsea,Free Kick
+M2,32:09,Shot on Target,29,Liverpool,Saved
+M2,55:14,Foul,2,Chelsea,Yellow Card
+M2,16:29,Foul,22,Chelsea,Free Kick
+M2,57:39,Shot on Target,27,Chelsea,Goal
+M2,21:47,Offside,9,Chelsea,Flagged
+M2,82:17,Assist,21,Chelsea,Successful
+M2,36:28,Goal,8,Chelsea,Successful
+M2,43:20,Assist,5,Liverpool,Successful
+M2,30:24,Shot on Target,23,Liverpool,Saved
+M2,09:26,Offside,18,Chelsea,Flagged
+M2,54:03,Foul,13,Chelsea,Yellow Card
+M2,74:24,Offside,12,Liverpool,Flagged
+M2,50:54,Offside,16,Liverpool,Flagged
+M2,35:27,Offside,13,Liverpool,Flagged
+M2,86:43,Offside,27,Liverpool,Flagged
+M2,17:39,Assist,30,Liverpool,Successful
+M2,76:36,Shot on Target,3,Liverpool,Goal
+M2,18:55,Offside,2,Liverpool,Flagged
+M2,49:20,Foul,11,Chelsea,Free Kick
+M2,49:17,Offside,27,Chelsea,Flagged
+M2,61:01,Shot on Target,12,Liverpool,Saved
+M2,84:04,Shot on Target,25,Liverpool,Saved
+M2,32:12,Goal,8,Liverpool,Successful
+M2,61:42,Goal,15,Liverpool,Successful
+M2,48:10,Assist,25,Liverpool,Successful
+M2,40:06,Assist,30,Liverpool,Successful
+M2,74:43,Offside,23,Chelsea,Flagged
+M2,10:37,Shot on Target,4,Liverpool,Goal
+M3,88:38,Goal,12,Real Madrid,Successful
+M3,85:23,Goal,1,Barcelona,Successful
+M3,63:06,Offside,21,Barcelona,Flagged
+M3,20:27,Foul,20,Barcelona,Free Kick
+M3,60:27,Shot on Target,11,Barcelona,Saved
+M3,12:17,Offside,25,Real Madrid,Flagged
+M3,73:39,Shot on Target,11,Barcelona,Saved
+M3,64:54,Corner,16,Real Madrid,Successful
+M3,46:51,Corner,9,Barcelona,Unsuccessful
+M3,72:00,Assist,3,Real Madrid,Successful
+M3,53:31,Assist,23,Real Madrid,Successful
+M3,83:45,Offside,26,Barcelona,Flagged
+M3,12:18,Foul,23,Barcelona,Yellow Card
+M3,40:42,Assist,16,Barcelona,Successful
+M3,55:47,Assist,12,Barcelona,Successful
+M3,35:19,Corner,4,Real Madrid,Successful
+M3,41:07,Shot on Target,7,Real Madrid,Saved
+M3,62:17,Shot on Target,4,Barcelona,Saved
+M3,38:14,Corner,10,Real Madrid,Successful
+M3,69:08,Corner,2,Real Madrid,Unsuccessful
+M3,90:08,Shot on Target,4,Barcelona,Saved
+M3,74:18,Offside,15,Barcelona,Flagged
+M3,24:03,Corner,4,Barcelona,Successful
+M3,52:31,Goal,5,Real Madrid,Successful
+M3,73:19,Goal,4,Real Madrid,Successful
+M3,78:38,Assist,25,Real Madrid,Successful
+M3,58:58,Offside,28,Barcelona,Flagged
+M3,40:36,Assist,20,Real Madrid,Successful
+M3,27:40,Foul,22,Barcelona,Yellow Card
+M3,21:15,Foul,6,Real Madrid,Yellow Card
+M3,53:28,Shot on Target,10,Barcelona,Saved
+M3,30:18,Shot on Target,23,Barcelona,Goal
+M3,10:43,Foul,26,Barcelona,Yellow Card
+M3,55:07,Assist,21,Real Madrid,Successful
+M3,35:52,Foul,2,Real Madrid,Yellow Card
+M3,40:38,Shot on Target,15,Barcelona,Saved
+M3,60:44,Corner,9,Barcelona,Unsuccessful
+M3,57:05,Assist,29,Real Madrid,Successful
+M3,42:38,Corner,3,Real Madrid,Successful
+M3,87:53,Assist,25,Real Madrid,Successful
+M3,74:02,Foul,17,Barcelona,Free Kick
+M3,36:11,Assist,21,Barcelona,Successful
+M3,12:30,Corner,11,Barcelona,Unsuccessful
+M3,86:06,Foul,14,Barcelona,Free Kick
+M3,37:42,Offside,15,Real Madrid,Flagged
+M3,41:16,Corner,25,Real Madrid,Unsuccessful
+M3,66:52,Goal,14,Barcelona,Successful
+M3,25:33,Corner,21,Barcelona,Unsuccessful
+M3,07:13,Corner,30,Real Madrid,Unsuccessful
+M3,57:56,Shot on Target,4,Barcelona,Saved
+M3,81:38,Foul,10,Real Madrid,Yellow Card
+M3,71:26,Goal,27,Real Madrid,Successful
+M3,60:07,Shot on Target,16,Real Madrid,Goal
+M3,66:45,Corner,27,Barcelona,Unsuccessful
+M3,61:15,Offside,13,Real Madrid,Flagged
+M3,77:32,Shot on Target,28,Real Madrid,Saved
+M3,36:49,Offside,30,Barcelona,Flagged
+M3,01:18,Shot on Target,27,Barcelona,Goal
+M3,20:28,Assist,12,Barcelona,Successful
+M3,71:48,Assist,15,Barcelona,Successful
